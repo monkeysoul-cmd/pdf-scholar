@@ -5,7 +5,7 @@ const StateContext = createContext(undefined);
 export function StateProvider({ children }) {
   const [token, setToken] = useState(() => {
     try {
-      const saved = localStorage.getItem("pdf_scholar_token");
+      const saved = localStorage.getItem("scholar_sphere_token");
       return (saved && typeof saved === "string" && saved.split(".").length === 3) ? saved : null;
     } catch {
       return null;
@@ -13,7 +13,7 @@ export function StateProvider({ children }) {
   });
   const [user, setUser] = useState(() => {
     try {
-      const saved = localStorage.getItem("pdf_scholar_user");
+      const saved = localStorage.getItem("scholar_sphere_user");
       return saved ? JSON.parse(saved) : null;
     } catch {
       return null;
@@ -27,8 +27,8 @@ export function StateProvider({ children }) {
   const [chatHistory, setChatHistory] = useState(() => {
     try {
       const saved = user?.id
-        ? localStorage.getItem(`pdf_scholar_chat_history_${user.id}`) || localStorage.getItem("pdf_scholar_chat_history")
-        : localStorage.getItem("pdf_scholar_chat_history");
+        ? localStorage.getItem(`scholar_sphere_chat_history_${user.id}`) || localStorage.getItem("scholar_sphere_chat_history")
+        : localStorage.getItem("scholar_sphere_chat_history");
       return saved ? JSON.parse(saved) : {};
     } catch {
       return {};
@@ -39,8 +39,8 @@ export function StateProvider({ children }) {
   const [quizScores, setQuizScores] = useState(() => {
     try {
       const saved = user?.id
-        ? localStorage.getItem(`pdf_scholar_quiz_scores_${user.id}`) || localStorage.getItem("pdf_scholar_quiz_scores")
-        : localStorage.getItem("pdf_scholar_quiz_scores");
+        ? localStorage.getItem(`scholar_sphere_quiz_scores_${user.id}`) || localStorage.getItem("scholar_sphere_quiz_scores")
+        : localStorage.getItem("scholar_sphere_quiz_scores");
       return saved ? JSON.parse(saved) : [];
     } catch {
       return [];
@@ -51,14 +51,14 @@ export function StateProvider({ children }) {
   useEffect(() => {
     if (user?.id) {
       try {
-        const savedHistory = localStorage.getItem(`pdf_scholar_chat_history_${user.id}`) || localStorage.getItem("pdf_scholar_chat_history");
+        const savedHistory = localStorage.getItem(`scholar_sphere_chat_history_${user.id}`) || localStorage.getItem("scholar_sphere_chat_history");
         setChatHistory(savedHistory ? JSON.parse(savedHistory) : {});
       } catch {
         setChatHistory({});
       }
 
       try {
-        const savedScores = localStorage.getItem(`pdf_scholar_quiz_scores_${user.id}`) || localStorage.getItem("pdf_scholar_quiz_scores");
+        const savedScores = localStorage.getItem(`scholar_sphere_quiz_scores_${user.id}`) || localStorage.getItem("scholar_sphere_quiz_scores");
         setQuizScores(savedScores ? JSON.parse(savedScores) : []);
       } catch {
         setQuizScores([]);
@@ -72,7 +72,7 @@ export function StateProvider({ children }) {
   // Sync quiz scores to localStorage per user
   useEffect(() => {
     if (user?.id) {
-      localStorage.setItem(`pdf_scholar_quiz_scores_${user.id}`, JSON.stringify(quizScores));
+      localStorage.setItem(`scholar_sphere_quiz_scores_${user.id}`, JSON.stringify(quizScores));
     }
   }, [quizScores, user?.id]);
 
@@ -92,7 +92,7 @@ export function StateProvider({ children }) {
   // Sync chat history to localStorage per user
   useEffect(() => {
     if (user?.id) {
-      localStorage.setItem(`pdf_scholar_chat_history_${user.id}`, JSON.stringify(chatHistory));
+      localStorage.setItem(`scholar_sphere_chat_history_${user.id}`, JSON.stringify(chatHistory));
     }
   }, [chatHistory, user?.id]);
 
@@ -168,8 +168,8 @@ export function StateProvider({ children }) {
     }
     setToken(data.token);
     setUser(data.user);
-    localStorage.setItem("pdf_scholar_token", data.token);
-    localStorage.setItem("pdf_scholar_user", JSON.stringify(data.user));
+    localStorage.setItem("scholar_sphere_token", data.token);
+    localStorage.setItem("scholar_sphere_user", JSON.stringify(data.user));
   };
 
   const register = async (username, password) => {
@@ -199,8 +199,8 @@ export function StateProvider({ children }) {
     setQuizQuestions([]);
     setChatHistory({});
     setQuizScores([]);
-    localStorage.removeItem("pdf_scholar_token");
-    localStorage.removeItem("pdf_scholar_user");
+    localStorage.removeItem("scholar_sphere_token");
+    localStorage.removeItem("scholar_sphere_user");
   };
 
   const selectDocument = (docId) => {

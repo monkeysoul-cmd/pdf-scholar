@@ -9,7 +9,7 @@ import {
   Eye,
   EyeOff,
 } from "lucide-react";
-import PDFScholarLogo from "./PDFScholarLogo";
+import ScholarSphereLogo from "./ScholarSphereLogo";
 import { motion, AnimatePresence } from "motion/react";
 import { playClick } from "../lib/sound-effects";
 
@@ -107,12 +107,12 @@ export default function Auth() {
             {/* Brand header */}
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-lg bg-white/[0.04] border border-white/[0.1] flex items-center justify-center text-[#00FF66] shrink-0">
-                <PDFScholarLogo className="w-[18px] h-[18px] text-[#00FF66]" />
+                <ScholarSphereLogo className="w-[18px] h-[18px] text-[#00FF66]" />
               </div>
               <div className="min-w-0">
                 <div className="flex items-center gap-2">
                   <span className="text-sm font-semibold text-white tracking-tight leading-none">
-                    PDF Scholar Hub
+                    Scholar Sphere AI
                   </span>
                   <span className="inline-flex items-center gap-1 text-[10px] font-mono text-[#00FF66] bg-[#00FF66]/[0.08] border border-[#00FF66]/20 px-1.5 py-0.5 rounded-full leading-none">
                     <span className="w-1 h-1 rounded-full bg-[#00FF66]" />
@@ -366,7 +366,7 @@ export default function Auth() {
 
         {/* Footer stamp */}
         <p className="text-center text-[10px] font-mono text-zinc-700 mt-5">
-          PDF Scholar Hub · Academic document intelligence
+          Scholar Sphere AI · Academic document intelligence
         </p>
       </motion.div>
     </div>

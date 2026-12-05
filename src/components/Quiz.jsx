@@ -751,7 +751,7 @@ export default function Quiz() {
             </motion.button>
             <span className="text-[10px] font-mono text-zinc-500 uppercase mt-4 flex items-center gap-1.5 bg-black/40 px-3 py-1.5 rounded-full border border-white/5">
               <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-              Calculates diagnostic score and saves to your Study Hub Dashboard
+              Calculates diagnostic score and saves to your Scholar Sphere AI Dashboard
             </span>
           </motion.div>
         </div>

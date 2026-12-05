@@ -1,12 +1,12 @@
 import React, { useId } from "react";
 
 /**
- * Ultra-Premium PDF Scholar Hub Brand Logo.
+ * Scholar Sphere AI Brand Logo.
  * Designed by a Senior Designer:
  * Features a sleek, minimalist glowing geometry that combines a document fold, 
  * an AI neural node, and a scholar cap silhouette.
  */
-export default function PDFScholarLogo({ className = "w-5 h-5", ...props }) {
+export default function ScholarSphereLogo({ className = "w-5 h-5", ...props }) {
   const rawId = useId();
   const safeId = rawId ? rawId.replace(/:/g, "_") : "default";
   const gradientId = `logoGradient_${safeId}`;
