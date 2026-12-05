@@ -16,7 +16,7 @@ import {
   Volume2,
   VolumeX
 } from "lucide-react";
-import PDFScholarLogo from "./PDFScholarLogo";
+import ScholarSphereLogo from "./ScholarSphereLogo";
 import { motion, AnimatePresence } from "motion/react";
 import { playClick, playBlip, isSoundEnabled, toggleSound } from "../lib/sound-effects";
 
@@ -109,9 +109,9 @@ export default function Sidebar() {
             playClick();
           }}
           className="w-10 h-10 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 flex items-center justify-center text-[#00FF66] shrink-0 shadow-inner cursor-pointer transition-colors relative group/logo"
-          title={collapsed ? "Expand Sidebar (Click to expand)" : "PDF Scholar Hub"}
+          title={collapsed ? "Expand Sidebar (Click to expand)" : "Scholar Sphere AI"}
         >
-          <PDFScholarLogo className="w-5 h-5 text-[#00FF66]" />
+          <ScholarSphereLogo className="w-5 h-5 text-[#00FF66]" />
           {collapsed && (
             <span className="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-[#00FF66] text-black flex items-center justify-center shadow-md">
               <ChevronRight className="w-2.5 h-2.5 stroke-[3]" />
@@ -124,9 +124,9 @@ export default function Sidebar() {
             collapsed ? "max-w-0 opacity-0 pointer-events-none -translate-x-2" : "max-w-[170px] opacity-100 translate-x-0 ml-2.5"
           }`}
         >
-          <div className="flex items-center gap-1 font-semibold text-base tracking-tight leading-none whitespace-nowrap">
-            <span className="text-[#00FF66] shrink-0">PDF</span>
-            <span className="text-white whitespace-nowrap truncate">Scholar Hub</span>
+          <div className="flex items-center gap-1 font-semibold text-[15px] tracking-tight leading-none whitespace-nowrap">
+            <span className="text-white shrink-0">Scholar Sphere</span>
+            <span className="text-[#00FF66] whitespace-nowrap truncate">AI</span>
           </div>
           <div className="flex items-center gap-1.5 text-[9px] font-mono tracking-widest text-zinc-400 uppercase mt-1 whitespace-nowrap">
             <span className="w-1.5 h-1.5 rounded-full bg-[#00FF66] shrink-0" />

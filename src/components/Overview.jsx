@@ -25,7 +25,7 @@ import {
   Maximize2
 } from "lucide-react";
 import VectorAIIcon from "./VectorAIIcon";
-import PDFScholarLogo from "./PDFScholarLogo";
+import ScholarSphereLogo from "./ScholarSphereLogo";
 import { motion, AnimatePresence } from "motion/react";
 import { playClick, playBlip } from "../lib/sound-effects";
 
@@ -676,13 +676,13 @@ export default function Overview() {
             whileHover={{ scale: 1.05 }}
             className="w-10 h-10 rounded-lg bg-white/[0.04] border border-white/10 flex items-center justify-center text-[#00FF66] shrink-0 shadow-inner"
           >
-            <PDFScholarLogo className="w-5 h-5 text-[#00FF66] " />
+            <ScholarSphereLogo className="w-5 h-5 text-[#00FF66] " />
           </motion.div>
           <div>
-            <div className="flex items-center gap-2 font-black text-2xl sm:text-3xl tracking-tight leading-none">
-              <span className="text-[#00FF66]">PDF</span>
-              <span className="text-white">
-                Scholar Hub
+            <div className="flex items-center gap-2 font-black text-2xl sm:text-3xl tracking-tight leading-none flex-wrap">
+              <span className="text-white">Scholar Sphere</span>
+              <span className="text-[#00FF66]">
+                AI
               </span>
               <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-mono bg-[#00FF66]/10 text-[#00FF66] border border-[#00FF66]/20 ml-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-[#00FF66]" />

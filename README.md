@@ -1,6 +1,6 @@
-# PDF Scholar RAG
+# Scholar Sphere AI
 
-PDF Scholar RAG is a Retrieval-Augmented Generation (RAG) assistant designed for scholarly papers and PDF documents. It enables users to upload PDF documents, extract and chunk text, generate text embeddings, store them in a persistent JSON-based vector database, and perform semantic searches. Users can chat with their documents with strict factual grounding and citations, test their knowledge with interactive quizzes, and explore how RAG architectures function under the hood.
+Scholar Sphere AI is a Retrieval-Augmented Generation (RAG) assistant designed for scholarly papers and PDF documents. It enables users to upload PDF documents, extract and chunk text, generate text embeddings, store them in a persistent JSON-based vector database, and perform semantic searches. Users can chat with their documents with strict factual grounding and citations, test their knowledge with interactive quizzes, and explore how RAG architectures function under the hood.
 
 ---
 

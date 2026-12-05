@@ -287,7 +287,7 @@ export default function Chat() {
                     {/* Speaker Label & High-Precision Telemetry Timestamp */}
                     <div className="flex items-center gap-2 text-[10px] font-mono text-zinc-500 uppercase px-1 tracking-wider">
                       {isUser ? <User className="w-3 h-3 text-zinc-400" /> : <VectorAIIcon className="w-3.5 h-3.5 text-[#00FF66]" />}
-                      <span>{isUser ? "You" : <span>PDF Scholar</span>}</span>
+                      <span>{isUser ? "You" : <span>Scholar Sphere AI</span>}</span>
                       <span>•</span>
                       <span>{msg.timestamp || new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}</span>
                     </div>

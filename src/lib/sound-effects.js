@@ -3,7 +3,7 @@ let audioCtx = null;
 let soundEnabled = true;
 
 if (typeof window !== "undefined") {
-  const saved = localStorage.getItem("pdf_scholar_sound");
+  const saved = localStorage.getItem("scholar_sphere_sound");
   soundEnabled = saved !== "false";
 }
 
@@ -28,7 +28,7 @@ export function isSoundEnabled() {
 export function toggleSound() {
   soundEnabled = !soundEnabled;
   if (typeof window !== "undefined") {
-    localStorage.setItem("pdf_scholar_sound", soundEnabled ? "true" : "false");
+    localStorage.setItem("scholar_sphere_sound", soundEnabled ? "true" : "false");
   }
   if (soundEnabled) {
     playClick();
